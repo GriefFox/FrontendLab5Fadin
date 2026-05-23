@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vue Clicker</title>
+    <style>
+        body { font-family: sans-serif; display: flex; flex-direction: column; align-items: center; padding-top: 60px; }
+        .counter { font-size: 64px; font-weight: bold; margin-bottom: 20px; }
+        button { font-size: 20px; padding: 14px 32px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <div class="counter">{{ count }}</div>
+        <button @click="add">Нажми меня!</button>
+    </div>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script>
+        Vue.createApp({ data: () => ({ count: 0 }), methods: { add() { this.count++; } } }).mount('#app');
+    </script>
+</body>
+</html>
